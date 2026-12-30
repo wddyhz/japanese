@@ -1,0 +1,5 @@
+_backups/
+*.backup-*
+tmp.html
+shot.png
+lesson.json
